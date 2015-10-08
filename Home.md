@@ -1,3 +1,5 @@
 # Wiki
 
-[Meetings](meetings)
+* [Conventions](conventions)
+* [Meetings](meetings)
+* [Git Workflow](Git-Workflow)
