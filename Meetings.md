@@ -1,5 +1,3 @@
-## Meetings
-
 ### Summary Meeting 08th October
 * Participants: Magnus Larsson, Michael Müller, Adam Risberg
 * Project Choice: Angle of Attack in Airfoil Simulations
