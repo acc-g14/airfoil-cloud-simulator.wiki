@@ -7,4 +7,4 @@
 
 ## Class Diagram
 
-![Class Diagram](https://cloud.githubusercontent.com/assets/7447108/10455626/a2130f30-71bc-11e5-8ff5-257e7b71b170.jpg)
+![Class Diagram](https://cloud.githubusercontent.com/assets/7447108/10464289/4dafa304-71e9-11e5-95a5-1a4b92350148.jpg)
